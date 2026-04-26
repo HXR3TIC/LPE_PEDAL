@@ -1,0 +1,14 @@
+build
+mx.scratch
+!.settings
+
+build/
+bin/
+obj/
+.vscode/
+.settings/
+.mxproject
+*.elf
+*.map
+*.bin
+*.list
